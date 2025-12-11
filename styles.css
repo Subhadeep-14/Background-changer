@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+
+}
+body{
+    background-color: burlywood;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#one, #two, #three{
+    width: 100px;
+    height: 100px;
+    background-color:white;
+    margin: 10px;
+}
